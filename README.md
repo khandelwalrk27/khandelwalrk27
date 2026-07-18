@@ -18,7 +18,6 @@
 - Data Science
 - Python for AI
 - Data Analysis
-- Deep Learning Basics
 
 🌐 Also exploring:
 - HTML
@@ -72,7 +71,6 @@
 - Exploratory Data Analysis (EDA)
 - Feature Engineering
 - Statistics for Data Science
-- Deep Learning
 - SQL for Analytics
 - Python Libraries
 
@@ -101,14 +99,9 @@ Features:
 
 ## 🎯 2026 Goals
 
-- ✅ Master Machine Learning
-- ✅ Build 10+ Data Science Projects
-- ✅ Learn Deep Learning
+- ✅ Machine Learning
 - ✅ Start Open Source Contributions
-- ✅ Participate in Hackathons
-- ✅ Solve 500+ DSA Problems
-
----
+- ✅ Participate in SIH hackathon
 
 ## 📈 GitHub Stats
 
